@@ -1,0 +1,9 @@
+user_id,old_status,new_status,old_reason,new_reason,delta_usdt,changed_ids
+U001,absent,eligible,-,top,20,D001|F001
+U002,absent,failed,-,low_deposit,0,D002|D102|F002
+U003,absent,failed,-,fill_order,0,D003|F003|F103
+U004,absent,eligible,-,base,10,D004|F004
+U005,absent,review,-,conflict,0,D005
+U006,absent,eligible,-,base,10,D006|F006
+U007,absent,pending,-,await_fill,0,D007
+U017,absent,pending,-,await_deposit,0,F017

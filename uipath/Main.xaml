@@ -1,0 +1,19 @@
+<Activity x:Class="Main" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:ui="http://schemas.uipath.com/workflow/activities">
+ <x:Members>
+  <x:Property Name="in_Batch" Type="InArgument(x:String)" />
+  <x:Property Name="in_Campaign" Type="InArgument(x:String)" />
+  <x:Property Name="in_Cutoff" Type="InArgument(x:String)" />
+ </x:Members>
+ <Sequence DisplayName="Export campaign snapshot">
+  <ui:InvokeWorkflowFile WorkflowFileName="ExportReports.xaml" DisplayName="Request and validate three reports">
+   <ui:InvokeWorkflowFile.Arguments>
+    <InArgument x:TypeArguments="x:String" x:Key="in_Batch">[in_Batch]</InArgument>
+    <InArgument x:TypeArguments="x:String" x:Key="in_Campaign">[in_Campaign]</InArgument>
+    <InArgument x:TypeArguments="x:String" x:Key="in_Cutoff">[in_Cutoff]</InArgument>
+   </ui:InvokeWorkflowFile.Arguments>
+  </ui:InvokeWorkflowFile>
+  <WriteLine Text="[in_Batch &amp; &quot; ready&quot;]" />
+ </Sequence>
+</Activity>

@@ -1,0 +1,9 @@
+batch_id,campaign_id,user_id,window_start,window_end,first_deposit_id,first_fill_id,eligible_volume,status,reason,reward_usdt
+batch_02,NEW26,U001,2026-06-01T09:00:00+00:00,2026-06-08T09:00:00+00:00,D001,F001,12000,eligible,top,20
+batch_02,NEW26,U002,2026-06-01T09:00:00+00:00,2026-06-08T09:00:00+00:00,D002,F002,9000,failed,low_deposit,0
+batch_02,NEW26,U003,2026-06-01T09:00:00+00:00,2026-06-08T09:00:00+00:00,D003,F003,12000,failed,fill_order,0
+batch_02,NEW26,U004,2026-06-01T09:00:00+00:00,2026-06-08T09:00:00+00:00,D004,F004,8000,eligible,base,10
+batch_02,NEW26,U005,2026-06-01T09:00:00+00:00,2026-06-08T09:00:00+00:00,-,-,0,review,conflict,0
+batch_02,NEW26,U006,2026-06-01T09:00:00+00:00,2026-06-08T09:00:00+00:00,D006,F006,10000,eligible,top,20
+batch_02,NEW26,U007,2026-06-01T09:00:00+00:00,2026-06-08T09:00:00+00:00,D007,-,0,pending,await_fill,0
+batch_02,NEW26,U017,2026-06-01T09:00:00+00:00,2026-06-08T09:00:00+00:00,D017,F017,12000,eligible,top,20

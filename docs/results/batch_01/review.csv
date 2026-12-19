@@ -1,0 +1,3 @@
+user_id,source,record,event_id,raw
+U005,deposits.csv,6,D005,"{""deposit_id"": ""D005"", ""user_id"": ""U005"", ""amount_usdt"": ""180"", ""status"": ""success"", ""completed_at"": ""2026-06-03T10:00:00Z"", ""received_at"": ""2026-06-03T10:01:00Z""}"
+U005,deposits.csv,7,D005,"{""deposit_id"": ""D005"", ""user_id"": ""U005"", ""amount_usdt"": ""220"", ""status"": ""success"", ""completed_at"": ""2026-06-03T10:00:00Z"", ""received_at"": ""2026-06-03T10:01:00Z""}"

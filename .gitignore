@@ -1,0 +1,8 @@
+__pycache__/
+reports/
+private/
+runs/
+*.log
+.env
+.local/
+*.bak

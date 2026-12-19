@@ -1,0 +1,2 @@
+campaign_id,start_at,end_at,window_days,min_deposit,volume_threshold,base_reward,top_reward
+NEW26,2026-06-01T00:00:00Z,2026-07-01T00:00:00Z,7,200,10000,10,20

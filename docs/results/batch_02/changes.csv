@@ -1,0 +1,3 @@
+user_id,old_status,new_status,old_reason,new_reason,delta_usdt,changed_ids
+U006,eligible,eligible,base,top,10,F106
+U017,pending,eligible,await_deposit,top,20,D017

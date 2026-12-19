@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AlteryxDocument yxmdVer="2022.3">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.RunCommand.RunCommand">
+        <Position x="210" y="110" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Command>python.exe</Command>
+          <CommandArguments>../reconcile.py 02</CommandArguments>
+          <WorkingDir>.</WorkingDir>
+          <RunSilent value="False" />
+          <RunMinimized value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>Stage 02</Name>
+          <DefaultAnnotationText>Evaluate Eligibility | Python</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxRunCommand" />
+    </Node>
+  </Nodes>
+  <Connections />
+  <Properties><Memory default="True" /><GlobalRecordLimit value="0" /><TempFiles default="True" /><Annotation on="True" includeToolName="False" /></Properties>
+</AlteryxDocument>

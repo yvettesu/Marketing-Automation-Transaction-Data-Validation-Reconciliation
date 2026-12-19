@@ -1,0 +1,4 @@
+batch_id,cutoff_at,source_name,export_status,row_count
+batch_02,2026-06-04T18:00:00Z,enrolments.csv,success,8
+batch_02,2026-06-04T18:00:00Z,deposits.csv,success,10
+batch_02,2026-06-04T18:00:00Z,trades.csv,success,9

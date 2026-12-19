@@ -1,0 +1,18 @@
+<Activity x:Class="ExportReports" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:ui="http://schemas.uipath.com/workflow/activities">
+ <x:Members>
+  <x:Property Name="in_Batch" Type="InArgument(x:String)" />
+  <x:Property Name="in_Campaign" Type="InArgument(x:String)" />
+  <x:Property Name="in_Cutoff" Type="InArgument(x:String)" />
+ </x:Members>
+ <Sequence DisplayName="Download CSVs from loopback reporting service">
+  <ui:InvokeCode DisplayName="Run exporter and stop on incomplete manifest" Language="VB" Code="Dim info As New System.Diagnostics.ProcessStartInfo(&quot;python.exe&quot;)&#10;info.UseShellExecute = False&#10;info.ArgumentList.Add(&quot;../export_reports.py&quot;)&#10;info.ArgumentList.Add(batch)&#10;info.ArgumentList.Add(campaign)&#10;info.ArgumentList.Add(cutoff)&#10;Using job As System.Diagnostics.Process = System.Diagnostics.Process.Start(info)&#10;job.WaitForExit()&#10;If job.ExitCode &lt;&gt; 0 Then Throw New System.Exception(&quot;Export incomplete. Check batch manifest.&quot;)&#10;End Using">
+   <ui:InvokeCode.Arguments>
+    <InArgument x:TypeArguments="x:String" x:Key="batch">[in_Batch]</InArgument>
+    <InArgument x:TypeArguments="x:String" x:Key="campaign">[in_Campaign]</InArgument>
+    <InArgument x:TypeArguments="x:String" x:Key="cutoff">[in_Cutoff]</InArgument>
+   </ui:InvokeCode.Arguments>
+  </ui:InvokeCode>
+ </Sequence>
+</Activity>

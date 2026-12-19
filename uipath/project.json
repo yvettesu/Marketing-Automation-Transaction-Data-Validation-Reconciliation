@@ -1,0 +1,12 @@
+{
+  "name": "CampaignExports",
+  "description": "Export and check a synthetic campaign snapshot",
+  "main": "Main.xaml",
+  "dependencies": {"UiPath.System.Activities": "[24.10.7]"},
+  "schemaVersion": "4.0",
+  "projectVersion": "1.0.0",
+  "studioVersion": "24.10.7.0",
+  "expressionLanguage": "VisualBasic",
+  "targetFramework": "Windows",
+  "designOptions": {"outputType": "Process"}
+}

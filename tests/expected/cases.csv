@@ -1,0 +1,9 @@
+user_id,status,reason,reward_usdt,status_2,reason_2,reward_usdt_2
+U001,eligible,top,20,eligible,top,20
+U002,failed,low_deposit,0,failed,low_deposit,0
+U003,failed,fill_order,0,failed,fill_order,0
+U004,eligible,base,10,eligible,base,10
+U005,review,conflict,0,review,conflict,0
+U006,eligible,base,10,eligible,top,20
+U007,pending,await_fill,0,pending,await_fill,0
+U017,pending,await_deposit,0,eligible,top,20

@@ -1,0 +1,64 @@
+{
+  "batch": "batch_02",
+  "cutoff": "2026-06-04T18:00:00+00:00",
+  "rules": {
+    "campaign_id": "NEW26",
+    "start_at": "2026-06-01T00:00:00Z",
+    "end_at": "2026-07-01T00:00:00Z",
+    "window_days": "7",
+    "min_deposit": "200",
+    "volume_threshold": "10000",
+    "base_reward": "10",
+    "top_reward": "20"
+  },
+  "users": {
+    "U001": {
+      "campaign_id": "NEW26",
+      "user_id": "U001",
+      "registered_at": "2026-06-01T08:00:00Z",
+      "enrolled_at": "2026-06-01T09:00:00Z"
+    },
+    "U002": {
+      "campaign_id": "NEW26",
+      "user_id": "U002",
+      "registered_at": "2026-06-01T08:00:00Z",
+      "enrolled_at": "2026-06-01T09:00:00Z"
+    },
+    "U003": {
+      "campaign_id": "NEW26",
+      "user_id": "U003",
+      "registered_at": "2026-06-01T08:00:00Z",
+      "enrolled_at": "2026-06-01T09:00:00Z"
+    },
+    "U004": {
+      "campaign_id": "NEW26",
+      "user_id": "U004",
+      "registered_at": "2026-06-01T08:00:00Z",
+      "enrolled_at": "2026-06-01T09:00:00Z"
+    },
+    "U005": {
+      "campaign_id": "NEW26",
+      "user_id": "U005",
+      "registered_at": "2026-06-01T08:00:00Z",
+      "enrolled_at": "2026-06-01T09:00:00Z"
+    },
+    "U006": {
+      "campaign_id": "NEW26",
+      "user_id": "U006",
+      "registered_at": "2026-06-01T08:00:00Z",
+      "enrolled_at": "2026-06-01T09:00:00Z"
+    },
+    "U007": {
+      "campaign_id": "NEW26",
+      "user_id": "U007",
+      "registered_at": "2026-06-01T08:00:00Z",
+      "enrolled_at": "2026-06-01T09:00:00Z"
+    },
+    "U017": {
+      "campaign_id": "NEW26",
+      "user_id": "U017",
+      "registered_at": "2026-06-01T08:00:00Z",
+      "enrolled_at": "2026-06-01T09:00:00Z"
+    }
+  }
+}
