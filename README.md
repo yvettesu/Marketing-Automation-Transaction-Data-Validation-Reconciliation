@@ -72,30 +72,44 @@ The project separates four recurring operational activities into independently v
 
 ```mermaid
 flowchart TD
+    A["UiPath: Export Reports"]
+    B{"All Reports Available?"}
+    C["Log Error and Pause Batch"]
+    D["Alteryx: Validate and Standardize Data"]
+    E{"Data Conflict?"}
+    F["Manual Review"]
+    G["Identify First Deposit and Trade"]
+    H["Apply Campaign Eligibility Rules"]
+    I["Calculate Reward Tiers"]
+    J["Reconcile with Previous Batch"]
+    K["Generate Final Reports"]
+    L["Reward Approval List"]
+    M["Batch Change Report"]
+    N["Campaign Overview"]
 
-    A[UiPath Report Extraction] --> B{All Required Reports Available?}
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    D --> E
+    E -->|Yes| F
+    E -->|No| G
+    G --> H
+    H --> I
+    I --> J
+    F --> J
+    J --> K
+    K --> L
+    K --> M
+    K --> N
 
-    B -->|No| C[Log Failure and Pause Batch]
-    B -->|Yes| D[Validate Data and Transaction IDs]
-
-    D -->|Conflicting Records| E[Manual Review Queue]
-    D -->|Valid Records| F[Identify Historical First Deposit and Trade]
-
-    R[Campaign Rules and Eligibility Window] --> G[Evaluate User Eligibility]
-
-    F --> G
-
-    G --> H[Customer Eligibility Details]
-    E --> H
-
-    H --> I[Batch Reconciliation]
-
-    P[Previous Batch Snapshot] --> I
-
-    I --> J[Reward Approval List]
-    I --> K[Batch Change Report]
-    I --> L[Campaign Overview]
-```
+    style A fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
+    style D fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
+    style C fill:#FEE2E2,stroke:#DC2626,color:#991B1B
+    style F fill:#FEF3C7,stroke:#D97706,color:#92400E
+    style L fill:#DCFCE7,stroke:#16A34A,color:#166534
+    style M fill:#DCFCE7,stroke:#16A34A,color:#166534
+    style N fill:#DCFCE7,stroke:#16A34A,color:#166534
+`
 
 ### Implementation Status
 
